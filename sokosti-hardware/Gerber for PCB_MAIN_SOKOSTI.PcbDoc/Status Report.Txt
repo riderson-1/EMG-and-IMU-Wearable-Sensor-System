@@ -1,0 +1,17 @@
+Project Outputs Generation Report
+---------------------------------
+Start Output Generation At 12:33:44 PM On 12/11/2026
+
+Output: NC Drill Files
+Type  : NC Drill
+From  : PCB Document [PCB_MAIN_SOKOSTI.PcbDoc]
+   Generated File[PCB_MAIN_SOKOSTI-RoundHoles.TXT]
+   Generated File[PCB_MAIN_SOKOSTI-SlotHoles.TXT]
+   Generated File[PCB_MAIN_SOKOSTI.LDP]
+   Generated File[PCB_MAIN_SOKOSTI.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 12:33:47 PM On 12/11/2026

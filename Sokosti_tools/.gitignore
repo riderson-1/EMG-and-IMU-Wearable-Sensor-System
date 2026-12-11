@@ -1,0 +1,30 @@
+# Generated outputs
+*.csv
+*.png
+*.bin
+*.log
+*.pdf
+*.tex
+*.npz
+*.mat
+*.ods
+output/
+outputs/
+
+# Local recordings and logs (not published)
+captures/
+EMG_captures/
+on_board_captures/
+logs/
+git_backup_logs/
+
+# Python / editor
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+*.code-workspace
+
+# AI prompt drafts
+prompt.md
+benchtop_tests/known_signals/pipeline.md

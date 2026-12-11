@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: c:\programdata\altium\vaultserverdata\arkservice\da7b749b-e143-487e-b246-c59a9b342d5c\s\e\PCB_MAIN_SOKOSTI.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=pcb_main_sokosti-roundholes.txt|DrillLayers=gtl,g1,g2,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=pcb_main_sokosti-slotholes.txt|DrillLayers=gtl,g1,g2,gbl

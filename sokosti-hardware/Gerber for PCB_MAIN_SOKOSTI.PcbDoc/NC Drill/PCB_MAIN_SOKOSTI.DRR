@@ -1,0 +1,22 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: PCB_MAIN_SOKOSTI.PcbDoc   12/11/2026  12:33:46 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : L1 (Signal) to L4 (Signal)
+ASCII RoundHoles File : PCB_MAIN_SOKOSTI-RoundHoles.TXT
+ASCII SlotHoles File : PCB_MAIN_SOKOSTI-SlotHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      8mil (0.2mm)                                              Round             879       PTH        63.75inch (1619.15mm)
+T2      24mil (0.6mm)                                             Slot              4         PTH        1.89inch (47.95mm)
+T3      28mil (0.7mm)                                             Round             20        PTH        1.25inch (31.75mm)
+T4      39mil (1mm)                                               Round             3         PTH        0.20inch (5.00mm)
+T5      43mil (1.1mm)                                             Round             18        PTH        11.04inch (280.43mm)
+T6      52mil (1.321mm)                                           Round             4         PTH        1.86inch (47.35mm)
+T7      24mil (0.6mm)                                             Round             2         NPTH       0.23inch (5.78mm)
+T8      126mil (3.2mm)                                            Round             4         NPTH       8.65inch (219.81mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              934
+
+Total Processing Time (hh:mm:ss) : 00:00:01

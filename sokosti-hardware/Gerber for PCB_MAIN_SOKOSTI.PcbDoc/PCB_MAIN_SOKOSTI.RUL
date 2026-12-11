@@ -1,0 +1,12 @@
+DRC Rules Export File for PCB: c:\programdata\altium\vaultserverdata\arkservice\da7b749b-e143-487e-b246-c59a9b342d5c\s\e\PCB_MAIN_SOKOSTI.PcbDoc
+RuleKind=Clearance|RuleName=Clearance Via to Pad (same net)|Scope=Board|Minimum=3.94
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion_Tented_Via|Scope=Board|Minimum=1.97
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion_BGA|Scope=Board|Minimum=1.97
+RuleKind=MinimumAnnularRing|RuleName=MinimumAnnularRing PTH|Scope=Board|Minimum=7.87
+RuleKind=Clearance|RuleName=Clearance inner layers|Scope=Board|Minimum=5.91
+RuleKind=Clearance|RuleName=Clearance different net|Scope=Board|Minimum=5.91
+RuleKind=MinimumAnnularRing|RuleName=MinimumAnnularRing Via|Scope=Board|Minimum=3.94
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion|Scope=Board|Minimum=1.97
+RuleKind=Width|RuleName=Width|Scope=Board|Minimum=3.94
+RuleKind=Clearance|RuleName=Clearance same net|Scope=Board|Minimum=3.94
+RuleKind=ShortCircuit|RuleName=ShortCircuit|Scope=Board|Allowed=0
