@@ -1,9 +1,11 @@
 # EMG-and-IMU-Wearable-Sensor-System
-Development of an Embedded Real-Time Sensor System for Human Motion Detection - Master’s Thesis in Automation and Electrical Engineering
+Development of an Embedded Real-Time Sensor System for Human Motion Detection - Master’s Thesis in Automation and Electrical Engineering at Aalto University.
 
 A wearable acquisition system for 16-channel surface EMG (dual ADS1299) and
 IMU data (BHI360), built around an nRF5340 running Zephyr RTOS. Data is
 streamed live to a PC over USB or BLE and recorded to a microSD card.
+
+The project's internal name was "Sokosti", after the highest peak in the Saariselkä fjell area in Finnish Lapland.
 
 ## Repository contents
 
